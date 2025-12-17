@@ -1,0 +1,9 @@
+[package]
+name = "project_service"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+windows-service = "0.6"
+log = "0.4"
+simplelog = "0.12"
